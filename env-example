@@ -1,0 +1,8 @@
+# OpenAI Configuration
+#OPENAI_API_KEY=your_openai_api_key_here
+#OPENAI_BASE_URL=https://api.openai.com/v1
+#OPENAI_MODEL=gpt-4o-mini
+
+
+# AWS Bedrock (if still needed for logging)
+#BEDROCK_LOG_GROUP_NAME=your_bedrock_log_group_name_here
