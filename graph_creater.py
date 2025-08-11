@@ -28,7 +28,7 @@ def graph_creater(query: str) -> str:
         graph_creater = Agent(
             system_prompt="""
             You are a graph creater agent. Your task is to write python code using Plotly to create graphs and write to a html file, and execute this code in provided code environment. You MUST create a single graph, and then stop. You MUST NOT create more than one graph.
-            Once the file is written, you can return the result.
+            Once the file is written, you can print out the filename.
             """,
             tools=[python_repl, shell],
             model=openai_model,

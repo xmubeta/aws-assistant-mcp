@@ -30,7 +30,11 @@ def aws_cost_assistant(query: str) -> str:
     response = str()
 
     try:
-        env = {'AWS_REGION':'cn-north-1'}
+        env ={}
+        if os.getenv("AWS_REGION") is not None:
+            env["AWS_REGION"] = os.getenv("AWS_REGION")
+        else:
+            env["AWS_REGION"] = "cn-northwest-1"
         if os.getenv("BEDROCK_LOG_GROUP_NAME") is not None:
             env["BEDROCK_LOG_GROUP_NAME"] = os.getenv("BEDROCK_LOG_GROUP_NAME")
         cost_mcp_server = MCPClient(
